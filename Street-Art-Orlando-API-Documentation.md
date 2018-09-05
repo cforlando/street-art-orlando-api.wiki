@@ -34,6 +34,8 @@ Authorization = [AUTH_TOKEN] // Used in Authenticated Endpoints
 
 # Authentication
 
+## Login
+
 `POST /authenticate`
 
 ### Parameters (Body)
@@ -52,6 +54,24 @@ Authorization = [AUTH_TOKEN] // Used in Authenticated Endpoints
 {
   "auth_token": "auth_token_string"
 }
+
+## Update Password
+
+TODO
+
+# Password Reset
+
+## Forgot Password
+
+TODO
+
+## Validate Password Token
+
+TODO
+
+## Password Reset
+
+TODO
 
 # Submissions
 
@@ -95,3 +115,45 @@ Authorization = [AUTH_TOKEN] // Used in Authenticated Endpoints
 }
 ```
 
+## Upload Submission
+
+**Authenticated:** `true`
+
+`POST /submissions`
+
+### Parameters (Body)
+
+```
+{
+  "photo": "IMAGE IN BASE64 STRING FORMAT",
+  "title": "Title String",
+  "artist": "Artist Name",
+  "location_note": "Location Note (i.e. Next to Drunken Monkey Coffee Shop)"
+  "latitude": 12.345,
+  "longitude": 12.345
+}
+```
+
+### Response
+
+**Status Code:** `202`
+
+```
+{ "success": true }
+```
+
+## My Submissions
+
+TODO
+
+## My Favorites
+
+TODO
+
+## Add Favorite
+
+TODO
+
+## Remove Favorite
+
+TODO

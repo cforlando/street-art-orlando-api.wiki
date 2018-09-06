@@ -319,3 +319,30 @@ Unfavorite Submission.
 **Response Code:** `204`
 
 *No Content*
+
+# Errors
+
+* Errors may be client side `4xx` or server side `5xx`.
+
+## Client Side Errors
+
+Client side errors may in some cases include a payload with messages that can be displayed to the user in an alert.
+
+### Single Error Message
+
+``` json
+{
+  "error": "Error Message"
+}
+```
+
+### Multiple Error Messages
+
+``` json
+{
+  "errors": [
+    "Error Message 1",
+    "Error Message 2"
+  ]
+}
+```
